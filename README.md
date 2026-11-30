@@ -2,7 +2,8 @@
 - Hi there, thank you for stopping by my github! 👋
 - My name in Vietnamese 🇻🇳 is Hoàng Phương Hạnh Dung, but I go by Ellie Hoang to make it comfortable for everyone.
 - 🎓 Currently a student at UTD, with the expectation to transfer to study Computer Science @ TAMU - College Station.
-- 🌏 Always an enthusiast in learning new languages (Japanese 🇯🇵, Arabic 🇸🇦, Chinese 🇨🇳), as well as technology 💻. Currently building most frequently with Python, HTML, CSS, and React.
+- 🌏 Always an enthusiast in learning new languages (Japanese 🇯🇵, Arabic 🇸🇦, Chinese 🇨🇳).
+- 💻 As well as technology, currently building most frequently with Python, HTML, CSS, and React.
 
 ---
 ## 🛠️ Technologies
