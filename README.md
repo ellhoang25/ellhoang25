@@ -1,11 +1,13 @@
-## Introduction
-> Hi there, thank you for stopping by my github!
-> My name in Vietnamese is Hoàng Phương Hạnh Dung, but I go by Ellie Hoang to make it comfortable for everyone.
-> Currently a student at UTD, with the expectation to transfer to study CS @ TAMU - College Station. Always an enthusiast in learning new languages - (Japanese, Arabic, Chinese), as well as technology - currently building most frequently with Python, HTML, CSS, and React.
+## 👩‍💻 Introduction
+Hi there, thank you for stopping by my github! 👋
+My name in Vietnamese 🇻🇳 is Hoàng Phương Hạnh Dung, but I go by Ellie Hoang to make it comfortable for everyone.
+🎓 Currently a student at UTD, with the expectation to transfer to study Computer Science @ TAMU - College Station.
+🌏 Always an enthusiast in learning new languages (Japanese 🇯🇵, Arabic 🇸🇦, Chinese 🇨🇳), as well as technology 💻. Currently building most frequently with Python, HTML, CSS, and React.
+
 ---
-## Technologies
-![Windows]([https://img.shields.io/badge/OS-Windows-2ea879?style=flat&logo=windows&logoColor=white](https://camo.githubusercontent.com/39a817b086d50a6c5b991cd1e34df5e9d6c6f24a71c0b5f0bef5db5ebc0b1ec5/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4f532d57696e646f772d696e666f726d6174696f6e616c3f7374796c653d666c6174266c6f676f3d77696e646f7773266c6f676f436f6c6f723d776869746526636f6c6f723d326262633861))
-![VSCode]([https://img.shields.io/badge/Editor-VSCode-2ea879?style=flat&logo=visualstudiocode&logoColor=white](https://camo.githubusercontent.com/bb080b5e2a3b36db7b162aaafaf17b78bec22dae5fac5a935a4b0e1b6714fea2/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f456469746f722d5653436f64652d696e666f726d6174696f6e616c3f7374796c653d666c6174266c6f676f3d76697375616c73747564696f636f6465266c6f676f436f6c6f723d776869746526636f6c6f723d326262633861))
+## 🛠️ Technologies
+![Windows](https://camo.githubusercontent.com/39a817b086d50a6c5b991cd1e34df5e9d6c6f24a71c0b5f0bef5db5ebc0b1ec5/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4f532d57696e646f772d696e666f726d6174696f6e616c3f7374796c653d666c6174266c6f676f3d77696e646f7773266c6f676f436f6c6f723d776869746526636f6c6f723d326262633861)
+![VSCode](https://camo.githubusercontent.com/bb080b5e2a3b36db7b162aaafaf17b78bec22dae5fac5a935a4b0e1b6714fea2/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f456469746f722d5653436f64652d696e666f726d6174696f6e616c3f7374796c653d666c6174266c6f676f3d76697375616c73747564696f636f6465266c6f676f436f6c6f723d776869746526636f6c6f723d326262633861)
 ![Jupyter](https://camo.githubusercontent.com/d0ac43029c5288d3a6d1b5cf3bf8d82c10d36ae2c46da82f10e8926a66b90eb5/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f456469746f722d4a7570797465722d696e666f726d6174696f6e616c3f7374796c653d666c6174266c6f676f3d6a757079746572266c6f676f436f6c6f723d776869746526636f6c6f723d326262633861)
 ![Python](https://camo.githubusercontent.com/4815003999d7b75c910a9ce8e69de724801476a147d1b0863f4cc6f486cdedfe/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f436f64652d507974686f6e2d696e666f726d6174696f6e616c3f7374796c653d666c6174266c6f676f3d707974686f6e266c6f676f436f6c6f723d776869746526636f6c6f723d326262633861)
 ![HTML](https://camo.githubusercontent.com/c74f1d1d896819767d1804423b7968b79c8408a5392f6fa2bb4f83e8bd4cacd9/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f436f64652d48544d4c2d696e666f726d6174696f6e616c3f7374796c653d666c6174266c6f676f3d68746d6c35266c6f676f436f6c6f723d776869746526636f6c6f723d326262633861)
